@@ -2418,6 +2418,25 @@ const MODELS = [
   "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/ ; https://china.googleblog.com/2026/11/gemini-4-hydrogen.html"
  },
  {
+  "company": "Google",
+  "model": "Gemini 4 Neon",
+  "release_date": "2026-11-18",
+  "tier": "mid",
+  "context_length": 1048576,
+  "total_params": null,
+  "active_params": null,
+  "open_weights": "N",
+  "price_input_usd": 3.0,
+  "price_cached_usd": 0.15,
+  "price_output_usd": 15.0,
+  "price_input_rmb": 21.6,
+  "price_cached_rmb": 1.08,
+  "price_output_rmb": 108.0,
+  "cache_hit_rate": 95,
+  "notes": "GA on the paid Gemini API on launch day 2026-11-18 (model ID gemini-4-neon); not on free tier. Sits between Gemini 4 Hydrogen (fast) and Carbon (frontier); Carbon-derived, aimed at complex software engineering, knowledge work and science. 1,048,576 unified input/output context, max output 65,536 (up to 1M with long decode). Flat pricing across the full 1M window; implicit context caching at $0.15/1M (Google states explicit caching unsupported). Four thinking levels (low/medium/high default/xhigh). Batch/Flex tier $1.50/$7.50. A separate 'Gemini 4 Neon for cyber' variant rolls out via the Fairwind Program (not GA). Pricing per Google official docs/release notes.",
+  "source": "blog.google Gemini 4 Neon release note; ai.google.dev pricing (via aimodelwatch.dev/models/gemini-4-neon)"
+ },
+ {
   "company": "Meta",
   "model": "Llama 3.3 70B Instruct",
   "release_date": "2024-12-06",
@@ -4406,6 +4425,25 @@ const MODELS = [
   "cache_hit_rate": null,
   "notes": "First callable model of the fourth-generation Qwen family, a two-week limited preview launched 2026-11-11 10:00 UTC+8 on Alibaba Cloud Model Studio (model ID qwen4-max-preview, alias qwen4.0-max-preview). 1M-token context, max output 393,216 tokens shared with reasoning, default thinking on with low/medium/xhigh effort (default xhigh); text/image/video input, text output; function calling, web search, structured output, OpenAI/Anthropic-compatible APIs. Preview ends 2026-11-25 24:00 UTC+8, then the model is withdrawn. Token pricing NOT published: subscription (Token Plan) access only, no pay-as-you-go rate. Preview-period Credits discounts (20% of standard, 8% overnight) are subscription promotions, not prompt-cache discounts, so cache_hit_rate is null. No parameter count, benchmark scores or open weights disclosed. Date corroborated by official Alibaba Cloud docs and Qwen's official X post; no standalone technical report.",
   "source": "https://help.aliyun.com/zh/model-studio/models ; https://www.alibabacloud.com/help/zh/doc-detail/3046862.html"
+ },
+ {
+  "company": "Alibaba",
+  "model": "Qwen4-Max",
+  "release_date": "2026-11-16",
+  "tier": "flagship",
+  "context_length": 1000000,
+  "total_params": "2.4T",
+  "active_params": "71B",
+  "open_weights": "N",
+  "price_input_usd": 1.5,
+  "price_cached_usd": 0.075,
+  "price_output_usd": 4.5,
+  "price_input_rmb": 10.0,
+  "price_cached_rmb": 0.5,
+  "price_output_rmb": 30.0,
+  "cache_hit_rate": 95,
+  "notes": "GA flagship of the Qwen4 generation, launched on the Qwen AI platform 2026-11-16 (Alibaba group press release 11-17), five days after the Token-Plan-only Qwen4-Max-Preview; first time on ordinary pay-as-you-go API. Sparse-MoE Qwen4 architecture with native vision; 2.4T total params, 71B active per token (+328B N-gram Embedding params). Closed weights - Alibaba says only smaller Qwen4 models will be open-sourced. Pricing officially published in BOTH currencies: China CN-Y 10/0.5/30 and international $1.5/$0.075/$4.5 (Singapore endpoint; Global/Beijing slightly lower) - both sides kept. Prices 25% below Qwen3.8-Max international list.",
+  "source": "alibabagroup.com press release 2026-11-17; qwen.ai blog (qwen4-max); Tencent News 2026-11-16; datastudios.org pricing breakdown of Alibaba Cloud Model Studio"
  },
  {
   "company": "Xiaomi",
