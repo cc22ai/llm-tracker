@@ -2935,6 +2935,25 @@ const MODELS = [
   "license": "MIT"
  },
  {
+  "company": "Z.ai",
+  "model": "GLM-5.4",
+  "release_date": "2026-11-23",
+  "tier": "flagship",
+  "context_length": 1000000,
+  "total_params": "750B",
+  "active_params": null,
+  "open_weights": "N",
+  "price_input_usd": null,
+  "price_cached_usd": null,
+  "price_output_usd": null,
+  "price_input_rmb": null,
+  "price_cached_rmb": null,
+  "price_output_rmb": null,
+  "cache_hit_rate": null,
+  "notes": "First flagship built on Loop Transformer architecture: 28 layers of the GLM-5 base looped two iterations; official claims 2T-3T-parameter-level intelligence at ~750B params. Native multimodal input (text/image/video/file in, text out) but a general text/code/chat foundation model. 1M context, 128K max output, thinking mode, up to 200 tok/s off-peak. Release 2026-11-23 verified by official Z.ai blog (z.ai/blog/glm-5.4), official docs (docs.z.ai/guides/llm/glm-5.4) and Chinese media (Securities Times, Tencent Cloud). Available first to GLM Coding Plan / ZCode / Z.ai Chat subscribers; standalone pay-as-you-go Model API still marked 'available upon completion of security assessment' as of 2026-11-30 — no official per-token price published, so all price fields left null. Third-party resellers (Qiniu Cloud, 360 AI) quote ~RMB 8 input / 2 cached / 28 output per 1M (75% cache discount) — unverified official rate, not adopted. No weights on Hugging Face yet (zai-org still shows GLM-5.3 as newest); open-sourcing planned after safety hardening → open_weights N. Excluded: GLM-5.3-Prime (OpenRouter serving variant), GLM-5.5 / GLM-6 (unreleased), GLM-5.3-FlashX-Legal (legal fine-tune).",
+  "source": "https://z.ai/blog/glm-5.4"
+ },
+ {
   "company": "DeepSeek",
   "model": "DeepSeek-V3",
   "release_date": "2024-12-26",
