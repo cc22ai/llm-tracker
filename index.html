@@ -1832,6 +1832,25 @@ const MODELS = [
   "source": "https://developers.openai.com/api/docs/models/gpt-6.2-sol ; https://developers.openai.com/codex/whats-new/gpt-62-astra-sol"
  },
  {
+  "company": "OpenAI",
+  "model": "GPT-6.2 Cyber",
+  "release_date": "2026-12-01",
+  "tier": "other (cyber)",
+  "context_length": null,
+  "total_params": null,
+  "active_params": null,
+  "open_weights": "N",
+  "price_input_usd": null,
+  "price_cached_usd": null,
+  "price_output_usd": null,
+  "price_input_rmb": null,
+  "price_cached_rmb": null,
+  "price_output_rmb": null,
+  "cache_hit_rate": null,
+  "notes": "Specialized cybersecurity foundation model, a gated-access variant of GPT-6.2 (distinct from the already-tracked GPT-6 Cyber of 2026-11-05). Announced by OpenAI at AWS re:Invent on 2026-12-01 US time (Chinese media 12-02); eligible customers can access early via OpenAI API, Codex and Amazon Bedrock (Daybreak Red program). Official re:Invent blog says GPT-6.2 Cyber is 'coming soon' to Bedrock; Chinese outlets report it as 'formally launched' — treat as gated early access rather than broad GA. No official model card, pricing, context length, max output or benchmark scores published; model ID gpt-6-2-cyber appears on third-party model registries but NOT on OpenAI's official docs/pricing/changelog pages as of 2026-12-06 -> all price/context/param fields null, no fabrication. No open weights. Successor step up from GPT-6 Cyber with stronger cyber performance and better token efficiency; tied to the $25M AWS Daybreak credits program. Excluded neighboring non-models: GPT-6.2 Astra for Law / healthcare configurations (configs, not new base models), GPT-Live-1.1 (voice). Sources: https://openai.com/index/openai-aws-reinvent-2026/ ; https://www.nbd.com.cn/articles/2026-12-02/4665232.html ; https://trustthebench.com/models/gpt-6-2-cyber.",
+  "source": "https://openai.com/index/openai-aws-reinvent-2026/ ; https://www.nbd.com.cn/articles/2026-12-02/4665232.html ; https://trustthebench.com/models/gpt-6-2-cyber"
+ },
+ {
   "company": "xAI",
   "model": "Grok-3",
   "release_date": "2025-02-17",
@@ -3644,6 +3663,25 @@ const MODELS = [
   "license": null
  },
  {
+  "company": "MiniMax",
+  "model": "MiniMax M4",
+  "release_date": "2026-12-03",
+  "tier": "flagship",
+  "context_length": 1000000,
+  "total_params": "2.74T",
+  "active_params": "66B",
+  "open_weights": "N",
+  "price_input_usd": 0.8,
+  "price_cached_usd": 0.05,
+  "price_output_usd": 3.1,
+  "price_input_rmb": 5.0,
+  "price_cached_rmb": 0.3,
+  "price_output_rmb": 20.0,
+  "cache_hit_rate": 93.75,
+  "notes": "New 6th-gen flagship, officially GA 2026-12-03 (MiniMax release notes, blog, API docs, pricing pages all consistent). Native multimodal MoE (text/image/video in, text out), 2.74T total / 66B active per token, 384 routed experts top-4 + 1 shared, 68 attention layers using new MSA2 sparse attention (~1/4 KV cache of MSA). 1M context (Tencent Cloud docs list 1,048,576). Thinking on by default and cannot be switched off; reasoning_effort low/medium/high/xhigh/max; thinking tokens billed as output. Official prices published in BOTH currencies: US $0.80 input / $0.05 cache-hit / $3.10 output and China RMB 5 / 0.3 / 20 per 1M tokens (cache-hit = 6.25% of input => 93.75% discount on USD basis; RMB basis 94%). Open-weights STATUS: officially positioned as open-weight flagship and 'will release weights soon', but as of 2026-12-06 weights are NOT actually available (GitHub repo has only tech report + README; no HF repo; vendor says safety reviews to complete in coming weeks) -> open_weights N until weights actually land. Hosted via MiniMax API, M Plan, MiniMax Code and OpenRouter (minimax/minimax-m4). No highspeed/flash variants. Sources: https://www.minimax.io/blog/m4 ; https://platform.minimax.io/docs/pricing/overview ; https://platform.minimax.io/docs/release-notes/models ; https://github.com/MiniMax-AI/MiniMax-M4 ; 第一财经/腾讯新闻 2026-12-04.",
+  "source": "https://www.minimax.io/blog/m4 ; https://platform.minimax.io/docs/pricing/overview ; https://platform.minimax.io/docs/release-notes/models ; https://github.com/MiniMax-AI/MiniMax-M4"
+ },
+ {
   "company": "Tencent",
   "model": "Hunyuan-Large",
   "release_date": "2024-11-05",
@@ -4475,6 +4513,25 @@ const MODELS = [
   "cache_hit_rate": 95,
   "notes": "GA flagship of the Qwen4 generation, launched on the Qwen AI platform 2026-11-16 (Alibaba group press release 11-17), five days after the Token-Plan-only Qwen4-Max-Preview; first time on ordinary pay-as-you-go API. Sparse-MoE Qwen4 architecture with native vision; 2.4T total params, 71B active per token (+328B N-gram Embedding params). Closed weights - Alibaba says only smaller Qwen4 models will be open-sourced. Pricing officially published in BOTH currencies: China CN-Y 10/0.5/30 and international $1.5/$0.075/$4.5 (Singapore endpoint; Global/Beijing slightly lower) - both sides kept. Prices 25% below Qwen3.8-Max international list.",
   "source": "alibabagroup.com press release 2026-11-17; qwen.ai blog (qwen4-max); Tencent News 2026-11-16; datastudios.org pricing breakdown of Alibaba Cloud Model Studio"
+ },
+ {
+  "company": "Alibaba",
+  "model": "Qwen4-35B-A3B",
+  "release_date": "2026-12-04",
+  "tier": "open-weight mid-size",
+  "context_length": 1000000,
+  "total_params": "35B",
+  "active_params": "3B",
+  "open_weights": "Y",
+  "price_input_usd": 0.06,
+  "price_cached_usd": 0.003,
+  "price_output_usd": 0.36,
+  "price_input_rmb": 0.4,
+  "price_cached_rmb": 0.02,
+  "price_output_rmb": 2.4,
+  "cache_hit_rate": 95,
+  "notes": "First open-weight model of the Qwen4 generation, officially released 2026-12-04 (some HF activity late 12-03); same architecture/training as closed Qwen4-Max but NOT the Max weights. Sparse MoE: 35B main params / ~3B active per token per official model card + Alibaba Cloud docs; HF blog states ~3.8B active and ~20.5B n-gram embedding (PLE) + ~2B MTP params => ~56-57B all-in (parameter accounting differs by source; kept official 35B/3B headline). Native multimodal (text/image/video in, text out), hybrid linear + sparse attention, 256 experts with 8+1 active, 1M context (API max input 991K / 983K in thinking mode, max output 128K / 256K thinking). Weights on HF (Qwen/Qwen4-35B-A3B) and ModelScope under Apache 2.0 (commercial use allowed); BF16/FP8/GGUF are checkpoints of the same model, not separate entries. Prices officially published in BOTH currencies: RMB 0.4/0.02/2.4 per 1M (Alibaba Cloud docs) and US $0.06/0.003/0.36 (Qwen Cloud international); cache-hit = 5% of input => 95% discount. Sources: https://help.aliyun.com/zh/model-studio/qwen4-35b-a3b ; https://huggingface.co/Qwen/Qwen4-35B-A3B ; https://huggingface.co/blog/qwen4 ; https://www.qwencloud.com/models/qwen4-35b-a3b.",
+  "source": "https://help.aliyun.com/zh/model-studio/qwen4-35b-a3b ; https://huggingface.co/Qwen/Qwen4-35B-A3B ; https://huggingface.co/blog/qwen4 ; https://www.qwencloud.com/models/qwen4-35b-a3b"
  },
  {
   "company": "Xiaomi",
