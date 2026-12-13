@@ -1851,6 +1851,25 @@ const MODELS = [
   "source": "https://openai.com/index/openai-aws-reinvent-2026/ ; https://www.nbd.com.cn/articles/2026-12-02/4665232.html ; https://trustthebench.com/models/gpt-6-2-cyber"
  },
  {
+  "company": "OpenAI",
+  "model": "GPT-6.3 Astra",
+  "release_date": "2026-12-11",
+  "tier": "flagship",
+  "context_length": 1050000,
+  "total_params": null,
+  "active_params": null,
+  "open_weights": "N",
+  "price_input_usd": 8.0,
+  "price_cached_usd": 0.4,
+  "price_output_usd": 40.0,
+  "price_input_rmb": 57.6,
+  "price_cached_rmb": 2.88,
+  "price_output_rmb": 288.0,
+  "cache_hit_rate": 95,
+  "notes": "New flagship reasoning model (gpt-6.3-astra); 24 days after GPT-6.2 Astra. Text/image/audio in, text out; native audio/video understanding + 24h 'persistent mode' via Responses API beta; max input 922K, max output 128K, knowledge cutoff 2026-05-18. Official price unchanged from 6.2 Astra: $8 in / $0.40 cached / $40 out per 1M; long-context (>272K input) billed $16/$0.80/$60. Cache hit $0.40 vs $8 full input = 95% discount. API-only, no open weights. Official US release date 2026-12-11 (system card); some CN media say 12-12 Beijing time. RMB not published by OpenAI (media spot-conversion ~53.5/2.7/267.7 not ingested).",
+  "source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+ },
+ {
   "company": "xAI",
   "model": "Grok-3",
   "release_date": "2025-02-17",
@@ -2704,6 +2723,25 @@ const MODELS = [
   "cache_hit_rate": 96,
   "notes": "Meta's smallest and most efficient Muse model, released 2026-11-09 (official research blog; model ID muse-ember-1.0). Standalone low-cost execution layer for high-volume agent subtasks (tool calls, coding subtasks, routing, extraction, long-document parsing); first model trained using Muse Wonder Full. Proprietary, API-only via Meta Model API / Muse Code / Google Cloud / Oracle Cloud; no open weights. 1,048,576-token input context, up to 524,288 output tokens; native text/image/audio/video/PDF input, text output; Supports Responses API and reasoning_effort. List prices for prompts <=200K tokens: $0.10 input / $0.004 cached / $0.50 output per 1M; long-context tier above 200K input is $0.30 input / $0.012 cached / $1.50 output. cache_hit_rate 96% = 1 - 0.004/0.10. Artificial Analysis Intelligence Index ~36 at max effort.",
   "source": "https://research.meta.ai/blog/muse-ember"
+ },
+ {
+  "company": "Meta",
+  "model": "Muse Ember 1.1",
+  "release_date": "2026-12-08",
+  "tier": "efficient",
+  "context_length": 1048576,
+  "total_params": null,
+  "active_params": null,
+  "open_weights": "N",
+  "price_input_usd": 0.07,
+  "price_cached_usd": 0.002,
+  "price_output_usd": 0.35,
+  "price_input_rmb": 0.504,
+  "price_cached_rmb": 0.0144,
+  "price_output_rmb": 2.52,
+  "cache_hit_rate": 97.14,
+  "notes": "Point upgrade to Muse Ember (1.0, 2026-11-09), same 1,048,576 ctx / 524,288 max output; smallest, most cost-efficient multimodal agent model. Text/image/audio/video/PDF in, text out. Model ID muse-ember-1.1. Price cut ~30% vs 1.0 ($0.07/$0.35 vs $0.10/$0.50; cached read halved $0.004->$0.002) and the >200K long-context premium removed (flat price at all lengths). Cache hit $0.002 vs $0.07 full input = 97.14% discount. Free Dec 8-15 2026 on Meta Model API/partners. API-only (Muse Code + Meta Model API), no downloadable weights; params undisclosed. Official research blog + dev blog corroborated.",
+  "source": "https://research.meta.ai/blog/muse-ember-1-1"
  },
  {
   "company": "Z.ai",
